@@ -1,0 +1,14 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "REST API for the BFHL challenge",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
